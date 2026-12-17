@@ -11,7 +11,7 @@ Practical projects for the Postrelational Databases course. The shared subject a
 | 3 | Class diagram | [Practice03_ClassDiagram](Practice03_ClassDiagram/) |
 | 4 | IRIS objects | [Practice04_Objects](Practice04_Objects/) |
 | 5 | Methods and unit testing | [Practice05_Methods](Practice05_Methods/) |
-| 6 | SQL | Planned |
+| 6 | SQL | [Practice06_SQL](Practice06_SQL/) |
 | 7 | Document model | Planned |
 | 8 | CSP, REST and SOAP | Planned |
 | — | Graphic work | Planned |
