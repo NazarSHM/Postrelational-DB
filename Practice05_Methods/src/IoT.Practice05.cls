@@ -27,9 +27,9 @@ ClassMethod Generate(count As %Integer = 3) As %Status
             Set sensor=..NewSensor(hub,key_"-S",unit,zone,room)
             Set sensor.CalibrationOffset=($Random(11)-5)/10
             If temperature {
-                Set value1=20+$Random(91)/10, value2=20+$Random(91)/10
+                Set value1=20+($Random(91)/10), value2=20+($Random(91)/10)
             } Else {
-                Set value1=45+$Random(201)/10, value2=45+$Random(201)/10
+                Set value1=45+($Random(201)/10), value2=45+($Random(201)/10)
             }
             Do ..AddReading(sensor,stamp1,value1)
             Do ..AddReading(sensor,stamp2,value2)
