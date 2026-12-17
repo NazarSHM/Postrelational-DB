@@ -47,12 +47,29 @@ ClassMethod OpenCollection(name As %String, key As %String) As %DocDB.Database
     Quit db
 }
 
-/// Upsert by the unique natural key; repeating Run does not create duplicates.
+/// Look up the system document ID before inserting or replacing the document.
 ClassMethod SaveDocuments(db As %DocDB.Database, documents As %DynamicArray, key As %String)
 {
     For i=0:1:documents.%Size()-1 {
-        Set doc=documents.%Get(i)
-        Set saved=db.%SaveDocumentByKey(doc,key,doc.%Get(key))
+        Set doc=documents.%Get(i), value=doc.%Get(key)
+        Set filter=[]
+        Do filter.%Push(key), filter.%Push(value), filter.%Push("=")
+        Set result=db.%FindDocuments(filter,["%DocumentId"])
+        Do ..Require(result.sqlcode>=0,"Document lookup failed for "_value)
+        Set rows=result.%Get("content")
+        If '$IsObject(rows) {
+            Do ..Require(result.sqlcode=100,"Unexpected lookup response for "_value)
+            Set rows=[]
+        }
+        Do ..Require(rows.%Size()<=1,"Duplicate document key: "_value)
+        If rows.%Size()=0 {
+            Set saved=db.%SaveDocument(doc)
+        } Else {
+            Set row=rows.%Get(0)
+            Set id=row.%Get("%DocumentId")
+            Do ..Require(id'="","Missing document ID for "_value)
+            Set saved=db.%SaveDocument(doc,id)
+        }
     }
 }
 

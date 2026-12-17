@@ -16,7 +16,7 @@ This practice uses the IoT class diagram from Practice 03 and native InterSystem
 - **Normalized object reference:** each actuator stores `ControlSensorSerialNumber`, referring to a sensor's `SerialNumber`.
 - Common properties of the abstract Device class appear in the sensor and actuator documents. Tags are arrays, thresholds are embedded maps; the Manual stream is omitted as required by the lecture.
 
-DocDB creates a unique indexed projection of each collection's natural key. Its own numeric document IDs are distinct from these logical reference keys. Run uses `%SaveDocumentByKey` to insert or update the seeded documents, so re-running it does not duplicate rows. Normalized references are checked explicitly by looking up the referenced documents; they are not automatically enforced foreign keys.
+DocDB creates a unique indexed projection of each collection's natural key. Its own numeric document IDs are distinct from these logical reference keys. Run uses `%FindDocuments` to find the system document ID by the unique natural key. It calls `%SaveDocument(doc)` for new documents and `%SaveDocument(doc,id)` for existing documents, so re-running it does not duplicate rows. Normalized references are checked explicitly by looking up the referenced documents; they are not automatically enforced foreign keys.
 
 The program prints every saved JSON document read back by its key and checks that the collection counts match. Expected totals: 12 documents, 8 hub references, 4 control-sensor references, 8 embedded locations, 8 embedded readings.
 
