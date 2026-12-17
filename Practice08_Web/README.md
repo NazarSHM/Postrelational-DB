@@ -56,6 +56,22 @@ Set sc=##class(IoT.WebSetup).Install()
 
 Open **http://127.0.0.1:52773/csp/iot08/IoT.HubPage.cls** and log in using your local IRIS account. If the API requests require separate authentication, select **API sign-in** and enter the same IRIS credentials. The credential header is kept only in the open browser tab's memory. Do not expose the container ports publicly or include credentials in Git, reports, or screenshots. The HTTP setup is intended for loopback only.
 
+## Repair of an existing REST application
+
+For an installation made before the REST configuration fix, the installer does not overwrite existing applications. From the IRIS terminal, change only the lab's REST application:
+
+```objectscript
+ZN "%SYS"
+Kill fix
+Set fix("CSPZENEnabled")=1
+Set fix("ServeFiles")=0
+Set sc=##class(Security.Applications).Modify("/csp/iot08api",.fix)
+Do $SYSTEM.Status.DisplayError(sc)
+ZN "USER"
+```
+
+These settings were verified on IRIS Community 2026.1: authenticated GET /hubs returned HTTP 200 and seven hub records. Password authentication remains enabled.
+
 ## Demonstration
 
 1. Confirm that previous hubs are listed.
