@@ -10,7 +10,7 @@ Practical projects for the Postrelational Databases course. The shared subject a
 | 2 | Globals and lists | [Practice02_Globals](Practice02_Globals/) |
 | 3 | Class diagram | [Practice03_ClassDiagram](Practice03_ClassDiagram/) |
 | 4 | IRIS objects | [Practice04_Objects](Practice04_Objects/) |
-| 5 | Methods and unit testing | Planned |
+| 5 | Methods and unit testing | [Practice05_Methods](Practice05_Methods/) |
 | 6 | SQL | Planned |
 | 7 | Document model | Planned |
 | 8 | CSP, REST and SOAP | Planned |
