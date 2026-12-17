@@ -9,7 +9,7 @@ Practical projects for the Postrelational Databases course. The shared subject a
 | 1 | Object-oriented programming | [Practice01_OOP](Practice01_OOP/) |
 | 2 | Globals and lists | [Practice02_Globals](Practice02_Globals/) |
 | 3 | Class diagram | [Practice03_ClassDiagram](Practice03_ClassDiagram/) |
-| 4 | IRIS objects | Planned |
+| 4 | IRIS objects | [Practice04_Objects](Practice04_Objects/) |
 | 5 | Methods and unit testing | Planned |
 | 6 | SQL | Planned |
 | 7 | Document model | Planned |
