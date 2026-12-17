@@ -1,0 +1,19 @@
+# Postrelational Databases
+
+Practical projects for the Postrelational Databases course. The shared subject area is an IoT device management system.
+
+## Practical work
+
+| No. | Topic | Source |
+|---|---|---|
+| 1 | Object-oriented programming | [Practice01_OOP](Practice01_OOP/) |
+| 2 | Globals and lists | Planned |
+| 3 | Class diagram | Planned |
+| 4 | IRIS objects | Planned |
+| 5 | Methods and unit testing | Planned |
+| 6 | SQL | Planned |
+| 7 | Document model | Planned |
+| 8 | CSP, REST and SOAP | Planned |
+| — | Graphic work | Planned |
+
+Build instructions and explanations are provided in each practice folder.
