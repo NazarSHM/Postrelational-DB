@@ -18,6 +18,7 @@ The hub's unique Code identifies it. Each device has a location and two tags.
 Sensors have two keyed thresholds and two timestamped readings. Actuators
 reference the sensor of their hub and contain a character-stream manual.
 Both actuator power values satisfy the 1–5000 W constraint.
+Calibration offsets, thresholds and readings use decimal scale 2, so fractional values are retained.
 
 ## Running on IRIS
 
@@ -76,5 +77,5 @@ readback traverse the objects and collections in O(D + T + A + R)
 application-level operations (excluding database index lookups and I/O).
 For this fixed demonstration dataset the number of records is constant.
 
-Implementation reviewed against the class diagram and IRIS APIs.
-Actual compilation and execution must be verified in the IRIS container.
+The initial compilation and object readback succeeded in IRIS Community 2026.1.
+A subsequent revision sets SCALE=2 to prevent the integer rounding observed in the initial readback. Recompile and run a new batch to verify the corrected precision.
