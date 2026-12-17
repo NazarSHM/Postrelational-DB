@@ -77,7 +77,12 @@ Do ##class(%UnitTest.Manager).RunTest("tests","/nodelete")
 
 Check the output for eight passed test methods. A failure is an actual
 test failure, not a reason to modify the assertion to make it pass.
-Compilation and test execution need to be verified on the IRIS server.
+## Verified result
+
+Compiled successfully in IRIS Community 2026.1 (Docker Desktop, WSL 2). Generate(3) saved three hubs (IDs 5, 6, 7), three sensors, three actuators, six embedded locations and six readings. The computed power values were 59, 0 and 129 W.
+
+The initial power-limit test exposed a missing required embedded Location.Building field in the test fixture. It was populated without changing the assertions. The final native unit-test run passed all 8 test methods and all 32 assertions: `All PASSED`.
+
 
 ## Complexity
 
