@@ -92,6 +92,9 @@ Method TestPowerLimits()
             Set actuator=##class(IoT.Actuator).%New()
             Set actuator.SerialNumber=code_"-A"_i, actuator.Name="Power test actuator"
             Set actuator.IsOnline=1, actuator.IsActive=0
+            // Populate the required embedded location so only PowerWatts varies.
+            Set actuator.Location=##class(IoT.Location).%New()
+            Set actuator.Location.Building="Test Lab", actuator.Location.Room="1"
             Set actuator.PowerWatts=$Piece("0,5001,1,5000",",",i)
             Set status(i)=actuator.%Save()
             Set actuator=""
