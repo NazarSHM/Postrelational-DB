@@ -77,5 +77,13 @@ readback traverse the objects and collections in O(D + T + A + R)
 application-level operations (excluding database index lookups and I/O).
 For this fixed demonstration dataset the number of records is constant.
 
-The initial compilation and object readback succeeded in IRIS Community 2026.1.
-A subsequent revision sets SCALE=2 to prevent the integer rounding observed in the initial readback. Recompile and run a new batch to verify the corrected precision.
+## Verified result
+
+Compiled successfully in InterSystems IRIS Community 2026.1 (Docker Desktop, WSL 2). The initial batch exposed integer rounding for %Decimal. After setting SCALE=2, all seven classes were recompiled and the second batch was saved and read back successfully.
+
+- Hub IDs: 3 and 4, two devices per hub.
+- Temperature readings: 23.5 and 24.2 C; calibration offset: 0.2.
+- Humidity readings: 58.2 and 54.7 %RH; calibration offset: -0.5.
+- Four embedded locations, four readings, sensor references and character streams were read back.
+
+The first test batch was retained; the corrected results above refer to the second batch.
