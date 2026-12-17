@@ -9,7 +9,7 @@ Relationship Devices As IoT.Device [ Cardinality = many, Inverse = Hub ];
 Index CodeIdx On Code [ Unique ];
 
 /// COS-based query: traverse the hub data global and open objects by ID.
-Query HubInventory() As %Query(ROWSPEC = "HubId:%String,HubCode:%String,HubName:%String,DeviceCount:%Integer")
+Query HubInventory() As %Query(ROWSPEC = "HubId:%String,HubCode:%String,HubName:%String,DeviceCount:%Integer") [ SqlProc ]
 {
 }
 

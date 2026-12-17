@@ -17,7 +17,7 @@ Method CurrentPowerGet() As %Integer
     Quit $Select(..IsActive:+..PowerWatts,1:0)
 }
 
-Query ByPower(minPower As %Integer) As %SQLQuery
+Query ByPower(minPower As %Integer) As %SQLQuery [ SqlProc ]
 {
     SELECT ID, SerialNumber, PowerWatts, IsActive
     FROM IoT.Actuator

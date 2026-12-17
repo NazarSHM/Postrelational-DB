@@ -12,7 +12,7 @@ Property Tags As list Of %String;
 
 Relationship Hub As IoT.DeviceHub [ Cardinality = one, Inverse = Devices ];
 
-Query OnlineDevices() As %SQLQuery
+Query OnlineDevices() As %SQLQuery [ SqlProc ]
 {
     SELECT ID, SerialNumber, Name, IsOnline
     FROM IoT.Device
