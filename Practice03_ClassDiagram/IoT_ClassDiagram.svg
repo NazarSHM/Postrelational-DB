@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="810" viewBox="0 0 1760 810">
+<rect width="1760" height="810" fill="#ffffff"/>
+<text x="880.0" y="36" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="26" font-weight="bold" font-style="normal" fill="#172c3c">IoT Device Management — Class Diagram</text>
+<rect x="32" y="115" width="425" height="229" fill="#ffffff" stroke="#25445d" stroke-width="2"/>
+<rect x="32" y="115" width="425" height="67" fill="#e7eef4" stroke="#25445d" stroke-width="2"/>
+<text x="244.5" y="141" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="bold" font-style="normal" fill="#172c3c">IoT.DeviceHub</text>
+<text x="244.5" y="165" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" font-style="normal" fill="#172c3c">%Persistent</text>
+<text x="45" y="211" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">Code: %String [Required]</text>
+<text x="45" y="239" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">Name: %String [Required]</text>
+<text x="45" y="267" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">Devices: Device [many; Inverse=Hub]</text>
+<text x="45" y="295" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">Index CodeIdx On Code [Unique]</text>
+<rect x="628" y="75" width="504" height="283" fill="#ffffff" stroke="#25445d" stroke-width="2"/>
+<rect x="628" y="75" width="504" height="67" fill="#e7eef4" stroke="#25445d" stroke-width="2"/>
+<text x="880.0" y="101" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="bold" font-style="italic" fill="#172c3c">IoT.Device</text>
+<text x="880.0" y="125" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" font-style="normal" fill="#172c3c">«abstract»  %Persistent</text>
+<text x="641" y="171" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">SerialNumber: %String [Required]</text>
+<text x="641" y="199" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">Name: %String [Required]</text>
+<text x="641" y="227" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">IsOnline: %Boolean</text>
+<text x="641" y="255" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">Location: Location [embedded]</text>
+<text x="641" y="283" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">Tags: list of %String</text>
+<text x="641" y="311" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">Hub: DeviceHub [one; Inverse=Devices]</text>
+<rect x="1302" y="143" width="425" height="165" fill="#ffffff" stroke="#25445d" stroke-width="2"/>
+<rect x="1302" y="143" width="425" height="67" fill="#e7eef4" stroke="#25445d" stroke-width="2"/>
+<text x="1514.5" y="169" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="bold" font-style="normal" fill="#172c3c">IoT.Location</text>
+<text x="1514.5" y="193" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" font-style="normal" fill="#172c3c">%SerialObject</text>
+<text x="1315" y="239" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">Building: %String [Required]</text>
+<text x="1315" y="267" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">Room: %String</text>
+<rect x="32" y="486" width="470" height="222" fill="#ffffff" stroke="#25445d" stroke-width="2"/>
+<rect x="32" y="486" width="470" height="67" fill="#e7eef4" stroke="#25445d" stroke-width="2"/>
+<text x="267.0" y="512" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="bold" font-style="normal" fill="#172c3c">IoT.Actuator</text>
+<text x="267.0" y="536" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" font-style="normal" fill="#172c3c">extends Device</text>
+<text x="45" y="582" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">PowerWatts: %Integer (MINVAL=1, MAXVAL=5000)</text>
+<text x="45" y="610" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">IsActive: %Boolean</text>
+<text x="45" y="638" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">ControlSensor: Sensor [reference]</text>
+<text x="45" y="666" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">Manual: %Stream.GlobalCharacter</text>
+<rect x="628" y="486" width="504" height="222" fill="#ffffff" stroke="#25445d" stroke-width="2"/>
+<rect x="628" y="486" width="504" height="67" fill="#e7eef4" stroke="#25445d" stroke-width="2"/>
+<text x="880.0" y="512" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="bold" font-style="normal" fill="#172c3c">IoT.Sensor</text>
+<text x="880.0" y="536" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" font-style="normal" fill="#172c3c">extends Device</text>
+<text x="641" y="582" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">Unit: %String [Required]</text>
+<text x="641" y="610" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">CalibrationOffset: %Decimal</text>
+<text x="641" y="638" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">Thresholds: array of %Decimal</text>
+<text x="641" y="666" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">Readings: Reading [children; Inverse=Sensor]</text>
+<rect x="1302" y="486" width="425" height="194" fill="#ffffff" stroke="#25445d" stroke-width="2"/>
+<rect x="1302" y="486" width="425" height="67" fill="#e7eef4" stroke="#25445d" stroke-width="2"/>
+<text x="1514.5" y="512" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="23" font-weight="bold" font-style="normal" fill="#172c3c">IoT.Reading</text>
+<text x="1514.5" y="536" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="17" font-weight="normal" font-style="normal" fill="#172c3c">%Persistent</text>
+<text x="1315" y="582" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">MeasuredAt: %TimeStamp [Required]</text>
+<text x="1315" y="610" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">Value: %Decimal [Required]</text>
+<text x="1315" y="638" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" fill="#172c3c">Sensor: Sensor [parent; Inverse=Readings]</text>
+<polyline points="457,228 628,228" fill="none" stroke="#25445d" stroke-width="2"/>
+<polygon points="457.0,228.0 469.0,235.0 481.0,228.0 469.0,221.0" fill="#ffffff" stroke="#25445d" stroke-width="2"/>
+<text x="495" y="209" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="16" font-weight="normal" font-style="normal" fill="#172c3c">0..1</text>
+<text x="596" y="209" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="16" font-weight="normal" font-style="normal" fill="#172c3c">0..*</text>
+<text x="543" y="254" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="16" font-weight="normal" font-style="normal" fill="#172c3c">one-many</text>
+<polyline points="1132,225 1302,225" fill="none" stroke="#25445d" stroke-width="2"/>
+<polygon points="1132.0,225.0 1144.0,232.0 1156.0,225.0 1144.0,218.0" fill="#25445d" stroke="#25445d" stroke-width="2"/>
+<text x="1161" y="205" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="16" font-weight="normal" font-style="normal" fill="#172c3c">1</text>
+<text x="1270" y="205" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="16" font-weight="normal" font-style="normal" fill="#172c3c">0..1</text>
+<text x="1217" y="253" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="16" font-weight="normal" font-style="normal" fill="#172c3c">embedded</text>
+<polyline points="267,486 267,414 744,414 744,358" fill="none" stroke="#25445d" stroke-width="2"/>
+<polygon points="744.0,358.0 734.0,376.0 754.0,376.0" fill="#ffffff" stroke="#25445d" stroke-width="2"/>
+<polyline points="880,486 880,358" fill="none" stroke="#25445d" stroke-width="2"/>
+<polygon points="880.0,358.0 870.0,376.0 890.0,376.0" fill="#ffffff" stroke="#25445d" stroke-width="2"/>
+<polyline points="502,593 628,593" fill="none" stroke="#25445d" stroke-width="2"/>
+<polyline points="613.0,585.0 628,593 613.0,601.0" fill="none" stroke="#25445d" stroke-width="2"/>
+<text x="535" y="575" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="16" font-weight="normal" font-style="normal" fill="#172c3c">0..*</text>
+<text x="600" y="575" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="16" font-weight="normal" font-style="normal" fill="#172c3c">0..1</text>
+<text x="565" y="619" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="16" font-weight="normal" font-style="normal" fill="#172c3c">reference</text>
+<polyline points="1132,583 1302,583" fill="none" stroke="#25445d" stroke-width="2"/>
+<polygon points="1132.0,583.0 1144.0,590.0 1156.0,583.0 1144.0,576.0" fill="#25445d" stroke="#25445d" stroke-width="2"/>
+<text x="1161" y="563" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="16" font-weight="normal" font-style="normal" fill="#172c3c">1</text>
+<text x="1272" y="563" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="16" font-weight="normal" font-style="normal" fill="#172c3c">0..*</text>
+<text x="1217" y="609" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="16" font-weight="normal" font-style="normal" fill="#172c3c">parent-children</text>
+<text x="32" y="771" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="18" font-weight="normal" font-style="normal" fill="#172c3c">IRIS notation: [Required] — mandatory value; [Unique] — unique index; Inverse — complementary relationship property.</text>
+</svg>

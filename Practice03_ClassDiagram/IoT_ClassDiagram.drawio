@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device" compressed="false">
+  <diagram id="iot-class-diagram" name="IoT Class Diagram">
+    <mxGraphModel dx="1760" dy="810" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1760" pageHeight="810" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="IoT Device Management — Class Diagram" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontColor=#172c3c;fontStyle=1;fontSize=26;" vertex="1" parent="1">
+          <mxGeometry x="180" y="8" width="1400" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="hub" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#25445d;strokeWidth=2;container=1;" vertex="1" parent="1">
+          <mxGeometry x="32" y="115" width="425" height="229" as="geometry" />
+        </mxCell>
+        <mxCell id="hub_header" value="&lt;b&gt;IoT.DeviceHub&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;%Persistent&lt;/span&gt;" style="rounded=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#e7eef4;strokeColor=#25445d;strokeWidth=2;fontColor=#172c3c;fontSize=23;fontFamily=Arial;connectable=0;" vertex="1" parent="hub">
+          <mxGeometry x="0" y="0" width="425" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="hub_p0" value="Code: %String [Required]" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="hub">
+          <mxGeometry x="10" y="75" width="407" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="hub_p1" value="Name: %String [Required]" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="hub">
+          <mxGeometry x="10" y="103" width="407" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="hub_p2" value="Devices: Device [many; Inverse=Hub]" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="hub">
+          <mxGeometry x="10" y="131" width="407" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="hub_p3" value="Index CodeIdx On Code [Unique]" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="hub">
+          <mxGeometry x="10" y="159" width="407" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="device" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#25445d;strokeWidth=2;container=1;" vertex="1" parent="1">
+          <mxGeometry x="628" y="75" width="504" height="283" as="geometry" />
+        </mxCell>
+        <mxCell id="device_header" value="&lt;b&gt;&lt;i&gt;IoT.Device&lt;/i&gt;&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;«abstract»  %Persistent&lt;/span&gt;" style="rounded=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#e7eef4;strokeColor=#25445d;strokeWidth=2;fontColor=#172c3c;fontSize=23;fontFamily=Arial;connectable=0;" vertex="1" parent="device">
+          <mxGeometry x="0" y="0" width="504" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="device_p0" value="SerialNumber: %String [Required]" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="device">
+          <mxGeometry x="10" y="75" width="486" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="device_p1" value="Name: %String [Required]" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="device">
+          <mxGeometry x="10" y="103" width="486" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="device_p2" value="IsOnline: %Boolean" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="device">
+          <mxGeometry x="10" y="131" width="486" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="device_p3" value="Location: Location [embedded]" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="device">
+          <mxGeometry x="10" y="159" width="486" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="device_p4" value="Tags: list of %String" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="device">
+          <mxGeometry x="10" y="187" width="486" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="device_p5" value="Hub: DeviceHub [one; Inverse=Devices]" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="device">
+          <mxGeometry x="10" y="215" width="486" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="location" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#25445d;strokeWidth=2;container=1;" vertex="1" parent="1">
+          <mxGeometry x="1302" y="143" width="425" height="165" as="geometry" />
+        </mxCell>
+        <mxCell id="location_header" value="&lt;b&gt;IoT.Location&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;%SerialObject&lt;/span&gt;" style="rounded=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#e7eef4;strokeColor=#25445d;strokeWidth=2;fontColor=#172c3c;fontSize=23;fontFamily=Arial;connectable=0;" vertex="1" parent="location">
+          <mxGeometry x="0" y="0" width="425" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="location_p0" value="Building: %String [Required]" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="location">
+          <mxGeometry x="10" y="75" width="407" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="location_p1" value="Room: %String" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="location">
+          <mxGeometry x="10" y="103" width="407" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="actuator" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#25445d;strokeWidth=2;container=1;" vertex="1" parent="1">
+          <mxGeometry x="32" y="486" width="470" height="222" as="geometry" />
+        </mxCell>
+        <mxCell id="actuator_header" value="&lt;b&gt;IoT.Actuator&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;extends Device&lt;/span&gt;" style="rounded=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#e7eef4;strokeColor=#25445d;strokeWidth=2;fontColor=#172c3c;fontSize=23;fontFamily=Arial;connectable=0;" vertex="1" parent="actuator">
+          <mxGeometry x="0" y="0" width="470" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="actuator_p0" value="PowerWatts: %Integer (MINVAL=1, MAXVAL=5000)" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="actuator">
+          <mxGeometry x="10" y="75" width="452" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="actuator_p1" value="IsActive: %Boolean" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="actuator">
+          <mxGeometry x="10" y="103" width="452" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="actuator_p2" value="ControlSensor: Sensor [reference]" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="actuator">
+          <mxGeometry x="10" y="131" width="452" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="actuator_p3" value="Manual: %Stream.GlobalCharacter" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="actuator">
+          <mxGeometry x="10" y="159" width="452" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="sensor" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#25445d;strokeWidth=2;container=1;" vertex="1" parent="1">
+          <mxGeometry x="628" y="486" width="504" height="222" as="geometry" />
+        </mxCell>
+        <mxCell id="sensor_header" value="&lt;b&gt;IoT.Sensor&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;extends Device&lt;/span&gt;" style="rounded=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#e7eef4;strokeColor=#25445d;strokeWidth=2;fontColor=#172c3c;fontSize=23;fontFamily=Arial;connectable=0;" vertex="1" parent="sensor">
+          <mxGeometry x="0" y="0" width="504" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="sensor_p0" value="Unit: %String [Required]" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="sensor">
+          <mxGeometry x="10" y="75" width="486" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="sensor_p1" value="CalibrationOffset: %Decimal" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="sensor">
+          <mxGeometry x="10" y="103" width="486" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="sensor_p2" value="Thresholds: array of %Decimal" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="sensor">
+          <mxGeometry x="10" y="131" width="486" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="sensor_p3" value="Readings: Reading [children; Inverse=Sensor]" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="sensor">
+          <mxGeometry x="10" y="159" width="486" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="reading" value="" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#25445d;strokeWidth=2;container=1;" vertex="1" parent="1">
+          <mxGeometry x="1302" y="486" width="425" height="194" as="geometry" />
+        </mxCell>
+        <mxCell id="reading_header" value="&lt;b&gt;IoT.Reading&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;%Persistent&lt;/span&gt;" style="rounded=0;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#e7eef4;strokeColor=#25445d;strokeWidth=2;fontColor=#172c3c;fontSize=23;fontFamily=Arial;connectable=0;" vertex="1" parent="reading">
+          <mxGeometry x="0" y="0" width="425" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="reading_p0" value="MeasuredAt: %TimeStamp [Required]" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="reading">
+          <mxGeometry x="10" y="75" width="407" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="reading_p1" value="Value: %Decimal [Required]" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="reading">
+          <mxGeometry x="10" y="103" width="407" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="reading_p2" value="Sensor: Sensor [parent; Inverse=Readings]" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;spacingLeft=3;fontFamily=Arial;fontSize=17.5;fontColor=#172c3c;connectable=0;" vertex="1" parent="reading">
+          <mxGeometry x="10" y="131" width="407" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#25445d;strokeWidth=2;exitX=1.0;exitY=0.4934;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5406;entryDx=0;entryDy=0;startArrow=diamond;startFill=0;startSize=14;endArrow=none;" edge="1" parent="1" source="hub" target="device">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_label0" value="one-many" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontColor=#172c3c;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="453" y="236" width="180" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_mult0_0" value="0..1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontColor=#172c3c;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="465" y="191" width="60" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_mult0_1" value="0..*" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontColor=#172c3c;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="566" y="191" width="60" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#25445d;strokeWidth=2;exitX=1.0;exitY=0.53;exitDx=0;exitDy=0;entryX=0.0;entryY=0.497;entryDx=0;entryDy=0;startArrow=diamond;startFill=1;startSize=14;endArrow=none;" edge="1" parent="1" source="device" target="location">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_label1" value="embedded" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontColor=#172c3c;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1127" y="235" width="180" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_mult1_0" value="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontColor=#172c3c;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1131" y="187" width="60" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_mult1_1" value="0..1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontColor=#172c3c;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="187" width="60" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#25445d;strokeWidth=2;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.2302;entryY=1.0;entryDx=0;entryDy=0;endArrow=block;endFill=0;endSize=13;startArrow=none;" edge="1" parent="1" source="actuator" target="device">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="267" y="414" />
+              <mxPoint x="744" y="414" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge3" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#25445d;strokeWidth=2;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;endArrow=block;endFill=0;endSize=13;startArrow=none;" edge="1" parent="1" source="sensor" target="device">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#25445d;strokeWidth=2;exitX=1.0;exitY=0.482;exitDx=0;exitDy=0;entryX=0.0;entryY=0.482;entryDx=0;entryDy=0;endArrow=open;endFill=0;endSize=11;startArrow=none;" edge="1" parent="1" source="actuator" target="sensor">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_label4" value="reference" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontColor=#172c3c;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="475" y="601" width="180" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_mult4_0" value="0..*" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontColor=#172c3c;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="505" y="557" width="60" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_mult4_1" value="0..1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontColor=#172c3c;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="570" y="557" width="60" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" value="" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;strokeColor=#25445d;strokeWidth=2;exitX=1.0;exitY=0.4369;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;startArrow=diamond;startFill=1;startSize=14;endArrow=none;" edge="1" parent="1" source="sensor" target="reading">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_label5" value="parent-children" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontColor=#172c3c;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1127" y="591" width="180" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_mult5_0" value="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontColor=#172c3c;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1131" y="545" width="60" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_mult5_1" value="0..*" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontColor=#172c3c;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1242" y="545" width="60" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="IRIS notation: [Required] — mandatory value; [Unique] — unique index; Inverse — complementary relationship property." style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Arial;fontColor=#172c3c;align=left;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="32" y="746" width="1694" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
