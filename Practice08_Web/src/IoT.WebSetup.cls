@@ -25,7 +25,8 @@ ClassMethod Install() As %Status
             Set props("NameSpace")="USER"
             Set props("Enabled")=1
             Set props("AutheEnabled")=32
-            Set props("CSPZENEnabled")=0
+            Set props("CSPZENEnabled")=1
+            Set props("ServeFiles")=0
             Set props("DispatchClass")="IoT.HubREST"
             Set props("Description")="Practice 8 IoT REST API"
             Set sc=##class(Security.Applications).Create("/csp/iot08api",.props)
