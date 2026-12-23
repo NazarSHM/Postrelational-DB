@@ -2,12 +2,6 @@
 
 Practical projects for the Postrelational Databases course. The shared subject area is an IoT device management system.
 
-**Stack:** InterSystems IRIS · ObjectScript · SQL · REST · SOAP · Docker
-
-## Featured work
-
-[Practice 08: IoT Hub API and browser interface](Practice08_Web/) demonstrates CRUD operations through both REST and SOAP using a shared persistence layer. It includes a local setup guide, documented endpoints, and separate browser/client tests.
-
 ## Practical work
 
 | No. | Topic | Source |
